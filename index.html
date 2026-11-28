@@ -3,68 +3,197 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>uwuify — Discord bot</title>
-  <meta name="description" content="A Discord bot that turns a member’s messages into uwu speak. Setup, commands, limits, permissions, and privacy explained here.">
+  <title>uwuify | The #1 uwu Discord bot: uwuify messages, 1,200,000+ users</title>
+  <meta name="description" content="uwuify is the Discord uwu bot used by over 1,200,000 people across its servers (as of Nov 28, 2026). Turn any member's messages into uwu speak, free. Add it in seconds.">
+  <meta name="keywords" content="uwuify, uwuify discord bot, uwu bot, uwu discord bot, uwu translator, uwu text generator, uwuify text, uwu speak bot, discord troll bot, discord webhook bot, owo bot, furry speak bot, best uwu bot">
+  <meta name="author" content="9pill">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <link rel="canonical" href="https://uwuify.uk/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="uwuify — Discord bot">
-  <meta property="og:description" content="Turn a member’s messages into uwu speak. Add the bot and get started.">
+  <meta property="og:site_name" content="uwuify">
+  <meta property="og:title" content="uwuify | The uwu Discord bot with 1,200,000+ users">
+  <meta property="og:description" content="Turn any member's messages into uwu speak. Free Discord bot. Add it in seconds.">
   <meta property="og:url" content="https://uwuify.uk/">
-  <meta name="theme-color" content="#fafaf8">
-  <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="uwuify | The uwu Discord bot">
+  <meta name="twitter:description" content="1,200,000+ users. Turn any member's messages into uwu speak.">
+  <meta name="theme-color" content="#f6f6f8">
+  <link rel="icon" type="image/png" href="/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Fredoka:wght@500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "uwuify",
+        "alternateName": ["uwuify Discord bot", "uwu bot"],
+        "applicationCategory": "SocialNetworkingApplication",
+        "operatingSystem": "Discord",
+        "url": "https://uwuify.uk/",
+        "description": "A Discord bot that turns a member's messages into uwu speak. Over 1,200,000 users across its servers as of November 28, 2026.",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "author": { "@type": "Person", "name": "9pill" },
+        "sameAs": [
+          "https://top.gg/bot/1429492700440166573",
+          "https://discord.com/discovery/applications/1429492700440166573",
+          "https://discordify.net/bot/uwuify/",
+          "https://www.botboard.gg/bots/uwuify-6573"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "name": "uwuify",
+        "url": "https://uwuify.uk/"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          { "@type": "Question", "name": "What is uwuify?", "acceptedAnswer": { "@type": "Answer", "text": "uwuify is a free Discord bot that turns a member's messages into uwu speak. It has over 1,200,000 users across all its servers as of November 28, 2026." } },
+          { "@type": "Question", "name": "How do I add the uwuify Discord bot?", "acceptedAnswer": { "@type": "Answer", "text": "Use the Add to Discord button on uwuify.uk, pick your server, then run /uwuify as an administrator or a whitelisted role." } },
+          { "@type": "Question", "name": "Does uwuify use AI?", "acceptedAnswer": { "@type": "Answer", "text": "No. uwuify uses simple text rules. Messages are transformed in memory and never saved." } },
+          { "@type": "Question", "name": "Can I uwuify someone secretly?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Turn on hide in /settings and nobody can see who ran the command." } }
+      ]
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <div class="page">
     <header>
-      <a class="brand" href="#" aria-label="uwuify home">uwuify</a>
-      <nav aria-label="Main navigation"><a href="#commands">Commands</a><a href="#privacy">Privacy</a><a href="https://discord.gg/HZthcDvdMz" target="_blank" rel="noopener noreferrer">Support</a></nav>
+      <a class="brand" href="#" aria-label="uwuify home">
+        <img src="/logo.png" alt="uwuify logo" width="30" height="30">
+        uwuify
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#commands">Commands</a>
+        <a href="#privacy">Privacy</a>
+        <a href="https://discord.gg/HZthcDvdMz" target="_blank" rel="noopener noreferrer">Support</a>
+      </nav>
     </header>
     <main id="main">
-      <section class="getting-started" id="how-it-works" aria-labelledby="setup-title">
-        <h1 id="setup-title">Getting started</h1>
-        <ol class="steps">
-          <li><a class="button" href="https://discord.com/oauth2/authorize?client_id=1429492700440166573" target="_blank" rel="noopener noreferrer">Add uwuify to your Discord server</a></li>
-          <li>Run <code>/uwuify</code> as an administrator or with a whitelisted role.</li>
-          <li>That’s it!</li>
-        </ol>
-        <p class="channel-note">uwuify only transforms messages in <strong>one channel at a time</strong>. To change the current channel, use <code>/webhook</code>.</p>
+      <section class="hero" aria-labelledby="hero-title">
+        <h1 id="hero-title">The Discord bot that makes everyone talk in uwu.</h1>
+        <p class="lede">uwuify rewrites a member's messages into uwu speak as they chat. Pick who, set how strong, and watch the server fall apart.</p>
+        <div class="actions">
+          <a class="button primary" href="https://discord.com/oauth2/authorize?client_id=1429492700440166573" target="_blank" rel="noopener noreferrer">Add uwuify to Discord</a>
+          <a class="button ghost" href="https://discord.gg/HZthcDvdMz" target="_blank" rel="noopener noreferrer">Join the support server</a>
+        </div>
+        <div class="proof">
+          <span><strong>1,200,000+ users</strong> across all servers, as of Nov 28, 2026</span>
+          <a href="https://www.botboard.gg/bots/uwuify-6573?ref=badge" target="_blank" rel="noopener noreferrer"><img src="https://www.botboard.gg/api/badge/uwuify-6573?type=servers" alt="uwuify on BotBoard" height="20"></a>
+        </div>
+
+        <div class="demo">
+          <label for="demo-in">Try it. Type anything.</label>
+          <textarea id="demo-in" rows="2">Hello, this is really lovely. I will be right there!</textarea>
+          <div class="demo-out" aria-live="polite"><span class="demo-name">uwuify</span><span id="demo-out">Hewwo, this is weawwy wovewy. I wiww be wight thewe! uwu</span></div>
+        </div>
       </section>
+
+      <section class="section" id="how-it-works" aria-labelledby="setup-title">
+        <h2 id="setup-title">Getting started</h2>
+        <ol class="steps">
+          <li><div><h3>Add the bot</h3><p>Use <a href="https://discord.com/oauth2/authorize?client_id=1429492700440166573" target="_blank" rel="noopener noreferrer">this invite link</a> and pick your server.</p></div></li>
+          <li><div><h3>Run <code>/uwuify</code></h3><p>You need to be an administrator or have a whitelisted role.</p></div></li>
+          <li><div><h3>That's it</h3><p>The chosen member's messages now come out as uwu.</p></div></li>
+        </ol>
+        <p class="small">uwuify only transforms messages in one channel at a time. You can see which channel in <code>/settings</code>.</p>
+      </section>
+
       <section class="section" id="commands" aria-labelledby="commands-title">
         <h2 id="commands-title">Commands</h2>
-        <div class="command-list">
-          <article class="command"><div><code>/uwuify</code><span class="access">Admin or whitelisted role</span></div><p>Turns a member’s messages into uwu speak.</p></article>
-          <article class="command"><div><code>/webhook</code><span class="access">Admin</span></div><p>Changes the channel where messages are transformed.</p></article>
-          <article class="command"><div><code>/intensity</code><span class="access">Admin</span></div><p>Changes the strength of the transformation.</p></article>
-          <article class="command"><div><code>/hidecommand</code><span class="access">Admin</span></div><p>Hides the command from other members.</p></article>
-          <article class="command"><div><code>/whitelist view</code><span class="access">Admin</span></div><p>Shows the roles allowed to use /uwuify.</p></article>
-          <article class="command"><div><code>/whitelist add</code><span class="access">Admin</span></div><p>Allows a role to use /uwuify.</p></article>
-          <article class="command"><div><code>/whitelist remove</code><span class="access">Admin</span></div><p>Removes a role’s access to /uwuify.</p></article>
+        <div class="commands">
+          <article class="command">
+            <code>/uwuify</code>
+            <p>The main command. Runs the transformation on a member's messages.</p>
+          </article>
+          <article class="command">
+            <code>/settings</code>
+            <p>Everything you can change, in one place:</p>
+            <ul>
+              <li><strong>Webhook.</strong> View the current webhook, which is the channel where messages are transformed.</li>
+              <li><strong>Whitelist.</strong> View, add, or remove roles that can use /uwuify. Up to 3 per server.</li>
+              <li><strong>Intensity.</strong> Set how strong the uwu transformation is.</li>
+              <li><strong>Hide.</strong> Hide /uwuify runs so nobody knows who is running them. Great for trolling.</li>
+            </ul>
+          </article>
+          <article class="command">
+            <code>/help</code>
+            <p>Shows what uwuify can do and how to set it up.</p>
+          </article>
         </div>
-        <p class="fine-print">Type a command in Discord, then choose its options.</p>
+        <p class="small">Type a command in Discord, then choose its options. Settings are for administrators.</p>
       </section>
+
       <section class="section" id="limits" aria-labelledby="limits-title">
         <h2 id="limits-title">Limits per server</h2>
-        <ul class="limits"><li><strong>1</strong> webhook</li><li><strong>5</strong> members uwuified at once</li><li><strong>3</strong> whitelisted roles</li></ul>
+        <ul class="limits"><li><strong>1</strong>webhook</li><li><strong>5</strong>members uwuified at once</li><li><strong>3</strong>whitelisted roles</li></ul>
       </section>
-      <section class="section split" id="permissions" aria-labelledby="permissions-title">
-        <div class="section-label"><h2 id="permissions-title">Permissions</h2></div>
-        <div class="permission-content"><p>The bot needs these permissions to read, replace, and repost messages in the active channel:</p><dl class="permission-list">
+
+      <section class="section" id="permissions" aria-labelledby="permissions-title">
+        <h2 id="permissions-title">Permissions</h2>
+        <p class="intro">uwuify needs these to read, replace, and repost messages in the active channel.</p>
+        <dl class="perms" style="margin-top:14px">
           <div><dt>View Channels</dt><dd>Access the channel where uwuify runs.</dd></div>
           <div><dt>Send Messages</dt><dd>Post transformed messages.</dd></div>
           <div><dt>Read Message History</dt><dd>Access messages in the channel.</dd></div>
           <div><dt>Manage Messages</dt><dd>Delete original messages so they can be replaced.</dd></div>
           <div><dt>Manage Webhooks</dt><dd>Create and manage the webhook used to repost messages.</dd></div>
-        </dl><aside class="note"><strong>Create Instant Invite is optional.</strong><p>If enabled, the bot saves a server invite the developer can use to join for support. Turn it off when adding the bot, or remove it in Server Settings → Roles. The bot works without it.</p></aside><p class="fine-print">If a webhook is blocked or deleted, check the channel’s permissions or ask in the <a href="https://discord.gg/HZthcDvdMz" target="_blank" rel="noopener noreferrer">support server</a>.</p></div>
-      </section>
-      <section class="section split" id="privacy" aria-labelledby="privacy-title">
-        <div class="section-label"><h2 id="privacy-title">Privacy policy</h2><p class="fine-print">Policy updated October 2026</p></div>
-        <div class="privacy-content"><article><h3>What the bot stores</h3><p>Your server ID, its webhook ID, and a server invite link if you grant Create Instant Invite. Only the developer can access these, to operate and support the bot.</p></article><article><h3>What happens to messages</h3><p>Messages are transformed in memory and discarded after reposting. Message content isn’t logged or saved to a database. No AI is involved. Usernames and user IDs aren’t stored.</p></article><article><h3>Removing your data</h3><p>Remove uwuify from your server to delete its stored server ID, webhook ID, and invite link.</p></article><article><h3>Sharing and contact</h3><p>Stored data isn’t sold or shared with third parties. For questions about your data, <a href="https://discord.gg/HZthcDvdMz" target="_blank" rel="noopener noreferrer">join the support server</a> and open a thread.</p></article></div>
+        </dl>
+        <aside class="note"><strong>Create Instant Invite is optional.</strong><p>If enabled, the bot saves a server invite the developer can use to join for support. Turn it off when adding the bot, or remove it in Server Settings, then Roles. The bot works without it.</p></aside>
+        <p class="small">If a webhook is blocked or deleted, check the channel's permissions or ask in the <a href="https://discord.gg/HZthcDvdMz" target="_blank" rel="noopener noreferrer">support server</a>.</p>
       </section>
 
+      <section class="section" id="find-us" aria-labelledby="find-title">
+        <h2 id="find-title">Find uwuify elsewhere</h2>
+        <ul class="links">
+          <li><a href="https://top.gg/bot/1429492700440166573" target="_blank" rel="noopener noreferrer">Top.gg<span>Vote, review, invite</span></a></li>
+          <li><a href="https://discord.com/discovery/applications/1429492700440166573" target="_blank" rel="noopener noreferrer">Discord App Directory<span>Official listing</span></a></li>
+          <li><a href="https://discordify.net/bot/uwuify/" target="_blank" rel="noopener noreferrer">Discordify<span>Share and invite</span></a></li>
+          <li><a href="https://www.botboard.gg/bots/uwuify-6573" target="_blank" rel="noopener noreferrer">BotBoard<span>Live server stats</span></a></li>
+        </ul>
+      </section>
+
+      <section class="section" id="faq" aria-labelledby="faq-title">
+        <h2 id="faq-title">Questions</h2>
+        <details><summary>What is uwuify?</summary><p>A free Discord bot that turns a member's messages into uwu speak. It has over 1,200,000 users across all its servers as of November 28, 2026.</p></details>
+        <details><summary>How do I add it to my server?</summary><p>Press Add uwuify to Discord, choose your server, then run /uwuify as an administrator or a whitelisted role.</p></details>
+        <details><summary>Does uwuify use AI?</summary><p>No. It uses simple text rules, so it is fast and predictable.</p></details>
+        <details><summary>Can I uwuify someone without them knowing who did it?</summary><p>Yes. Turn on hide in /settings and nobody can see who ran the command.</p></details>
+      </section>
+
+      <section class="section" id="privacy" aria-labelledby="privacy-title">
+        <h2 id="privacy-title">Privacy policy</h2>
+        <p class="small" style="margin:-10px 0 20px">Updated November 2026</p>
+        <div class="privacy">
+          <article><h3>What the bot stores</h3><p>Your server ID, its webhook ID, and a server invite link if you grant Create Instant Invite. Only the developer can access these, to operate and support the bot.</p></article>
+          <article><h3>What happens to messages</h3><p>Messages are transformed in memory and discarded after reposting. Message content isn't logged or saved to a database. No AI is involved. Usernames and user IDs aren't stored.</p></article>
+          <article><h3>Removing your data</h3><p>Remove uwuify from your server to delete its stored server ID, webhook ID, and invite link.</p></article>
+          <article><h3>Sharing and contact</h3><p>Stored data isn't sold or shared with third parties. For questions about your data, <a href="https://discord.gg/HZthcDvdMz" target="_blank" rel="noopener noreferrer">join the support server</a> and open a thread.</p></article>
+        </div>
+      </section>
     </main>
-    <footer><span>uwuify · made by @9pill</span><a href="#main">Back to top</a></footer>
+
+    <footer><span>uwuify, made by @9pill</span><a href="#main">Back to top</a></footer>
   </div>
+
+  <script>
+    (function () {
+      var i = document.getElementById('demo-in'), o = document.getElementById('demo-out');
+      function uwu(t) {
+        var s = t.replace(/[rl]/g, 'w').replace(/[RL]/g, 'W')
+                 .replace(/n([aeiou])/g, 'ny$1').replace(/N([aeiou])/g, 'Ny$1')
+                 .replace(/ove/g, 'uv');
+        return s.trim() ? s + ' uwu' : '';
+      }
+      i.addEventListener('input', function () { o.textContent = uwu(i.value); });
+    })();
+  </script>
 </body>
 </html>
