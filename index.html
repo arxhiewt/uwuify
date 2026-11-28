@@ -56,7 +56,7 @@
           { "@type": "Question", "name": "How do I add the uwuify Discord bot?", "acceptedAnswer": { "@type": "Answer", "text": "Use the Add to Discord button on uwuify.uk, pick your server, then run /uwuify as an administrator or a whitelisted role." } },
           { "@type": "Question", "name": "Does uwuify use AI?", "acceptedAnswer": { "@type": "Answer", "text": "No. uwuify uses simple text rules. Messages are transformed in memory and never saved." } },
           { "@type": "Question", "name": "Can I uwuify someone secretly?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Turn on hide in /settings and nobody can see who ran the command." } }
-      ]
+        ]
       }
     ]
   }
@@ -87,12 +87,6 @@
         <div class="proof">
           <span><strong>1,200,000+ users</strong> across all servers, as of Nov 28, 2026</span>
           <a href="https://www.botboard.gg/bots/uwuify-6573?ref=badge" target="_blank" rel="noopener noreferrer"><img src="https://www.botboard.gg/api/badge/uwuify-6573?type=servers" alt="uwuify on BotBoard" height="20"></a>
-        </div>
-
-        <div class="demo">
-          <label for="demo-in">Try it. Type anything.</label>
-          <textarea id="demo-in" rows="2">Hello, this is really lovely. I will be right there!</textarea>
-          <div class="demo-out" aria-live="polite"><span class="demo-name">uwuify</span><span id="demo-out">Hewwo, this is weawwy wovewy. I wiww be wight thewe! uwu</span></div>
         </div>
       </section>
 
@@ -182,18 +176,5 @@
 
     <footer><span>uwuify, made by @9pill</span><a href="#main">Back to top</a></footer>
   </div>
-
-  <script>
-    (function () {
-      var i = document.getElementById('demo-in'), o = document.getElementById('demo-out');
-      function uwu(t) {
-        var s = t.replace(/[rl]/g, 'w').replace(/[RL]/g, 'W')
-                 .replace(/n([aeiou])/g, 'ny$1').replace(/N([aeiou])/g, 'Ny$1')
-                 .replace(/ove/g, 'uv');
-        return s.trim() ? s + ' uwu' : '';
-      }
-      i.addEventListener('input', function () { o.textContent = uwu(i.value); });
-    })();
-  </script>
 </body>
 </html>
